@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+.bg-secondary {
+  background-color: #f1f5f9;
+}
+.bg-primary {
+  background-color: #f19100;
+}
+
+#BOX {
+  font-size: 2rem;
+  font-weight: bold;
+  display: inline-block;
+
+  /* background-clip: text; */
+  /* -webkit-background-clip: text; */
+  /* برای کروم و سافاری */
+  /* color: linear-gradient(45deg, #98e665, #85bdf6); */
+
+  animation: MOVE 3s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes MOVE {
+  0% {
+    background: linear-gradient(300deg, #f19100, #643c00);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  100% {
+    background: linear-gradient(660deg, #643c00, #f19100);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+}
+
+.container {
+  width: 1350px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
